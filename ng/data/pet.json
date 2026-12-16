@@ -440,5 +440,14 @@
     {
         "id":120, "security":"83d725cf5437b6b8", "releaseDate":"2026-11-27", "name":"Goosinn",
         "criteria":{"type":"pack", "info":"Black Friday 2026", "text":"Desbloqueado en el Pack exclusivo\nBlack Friday 2026"}
+    },
+    {
+        "id":121, "security":"e6dec5b79445eac3", "releaseDate":"2026-12-04", "name":"Go ! Go ! Goose !",
+        "criteria":{"type":"episode", "info":"26", "text":"Desbloqueado en el episodio 26"}
+    },
+
+    {
+        "id":123, "security":"d5e2f5759c295afe", "releaseDate":"2026-12-15", "name":"Stuffed with Love",
+        "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"}
     }
 ]

@@ -2766,7 +2766,24 @@
         ], "criteria":{"type":"jobTask", "info":"Casco (Episodio 18)", "text":"Desbloqueado en la Misión del día\nCasco"},
         "releaseDate":"2025-08-01"
     },
-
+    {
+        "groupId":1519, "zone":"feet", "category":"shoes", "security":"5a56a4fe44f8a09a", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Zapatos",
+        "outfitName":"What the F***?",
+        "variations":[
+            {"id":1519, "colors":["pink"]},
+            {"id":1520, "colors":["white"]},
+            {"id":1521, "colors":["yellow"]},
+            {"id":1522, "colors":["blue"]},
+            {"id":1523, "colors":["purple"]},
+            {"id":1524, "colors":["red"]},
+            {"id":1525, "colors":["yellow"]},
+            {"id":1526, "colors":["black"]},
+            {"id":1527, "colors":["pink"]},
+            {"id":1528, "colors":["green"]}
+        ], "criteria":{"type":"jobTask", "info":"Estuche (Episodio 26)", "text":"Desbloqueado en la Misión del día\nEstuche"},
+        "releaseDate":"2026-12-04"
+    },
     {
         "groupId":1529, "zone":"waistToKnee", "category":"pants", "security":"af3fcc2ca5373585", "multiLayered":false, "layerBehavior":"normal",
         "name":"Leggings",
@@ -3037,7 +3054,24 @@
         ], "criteria":{"type":"jobTask", "info":"Casco (Episodio 18)", "text":"Desbloqueado en la Misión del día\nCasco"},
         "releaseDate":"2025-08-01"
     },
-
+    {
+        "groupId":1679, "zone":"arms", "category":"bag", "security":"450af3f39534c799", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Bolso",
+        "outfitName":"Playing in the Rain",
+        "variations":[
+            {"id":1679, "colors":["blue"]},
+            {"id":1680, "colors":["blue"]},
+            {"id":1681, "colors":["green"]},
+            {"id":1682, "colors":["yellow"]},
+            {"id":1683, "colors":["purple"]},
+            {"id":1684, "colors":["pink"]},
+            {"id":1685, "colors":["green"]},
+            {"id":1686, "colors":["white"]},
+            {"id":1687, "colors":["red"]},
+            {"id":1688, "colors":["orange"]}
+        ], "criteria":{"type":"jobTask", "info":"Estuche (Episodio 26)", "text":"Desbloqueado en la Misión del día\nEstuche"},
+        "releaseDate":"2026-12-04"
+    },
     {
         "groupId":1689, "zone":"torso", "category":"top", "security":"4c0b88c56826f392", "multiLayered":false, "layerBehavior":"normal",
         "name":"Camiseta",
@@ -3192,7 +3226,24 @@
         ], "criteria":{"type":"jobTask", "info":"Snacks", "text":"Desbloqueado en la Misión del día\nSnacks"},
         "releaseDate":"2025-12-05"
     },
-
+    {
+        "groupId":1770, "zone":"torso_waistToKnee", "category":"dress", "security":"2d87046f6f6c9dcf", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Vestido",
+        "outfitName":"Flowerly",
+        "variations":[
+            {"id":1770, "colors":["pink"]},
+            {"id":1771, "colors":["purple"]},
+            {"id":1772, "colors":["blue"]},
+            {"id":1773, "colors":["blue"]},
+            {"id":1774, "colors":["white"]},
+            {"id":1775, "colors":["black"]},
+            {"id":1776, "colors":["brown"]},
+            {"id":1777, "colors":["green"]},
+            {"id":1778, "colors":["yellow"]},
+            {"id":1779, "colors":["red"]}
+        ], "criteria":{"type":"jobTask", "info":"Estuche (Episodio 26)", "text":"Desbloqueado en la Misión del día\nEstuche"},
+        "releaseDate":"2026-12-04"
+    },
     {
         "groupId":1780, "zone":"head", "category":"wig", "security":"d1bc61b2a833de5a", "multiLayered":true, "layerBehavior":"normal",
         "name":"Peluca",
@@ -3247,7 +3298,42 @@
         ], "criteria":{"type":"jobTask", "info":"Grapadora (Episodio 16)", "text":"Desbloqueado en la Misión del día\nGrapadora"},
         "releaseDate":"2025-05-30"
     },
-
+    {
+        "groupId":1810, "zone":"torso_waistToKnee", "category":"dress", "security":"2d6f2bb46a513453", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Vestido",
+        "outfitName":"Royal Fighter",
+        "variations":[
+            {"id":1810, "colors":["blue","yellow"]},
+            {"id":1811, "colors":["blue","yellow"]},
+            {"id":1812, "colors":["purple","blue"]},
+            {"id":1813, "colors":["blue","brown"]},
+            {"id":1814, "colors":["red","green"]},
+            {"id":1815, "colors":["black","red"]},
+            {"id":1816, "colors":["white","grey"]},
+            {"id":1817, "colors":["pink","yellow"]},
+            {"id":1818, "colors":["green","purple"]},
+            {"id":1819, "colors":["pink","green"]}
+        ], "criteria":{"type":"jobTask", "info":"Estuche (Episodio 26)", "text":"Desbloqueado en la Misión del día\nEstuche"},
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":1820, "zone":"arms", "category":"armAccessory", "security":"3362317a4e4b8358", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Puños",
+        "outfitName":"Royal Fighter",
+        "variations":[
+            {"id":1820, "colors":["silver"]},
+            {"id":1821, "colors":["blue","silver"]},
+            {"id":1822, "colors":["purple"]},
+            {"id":1823, "colors":["brown"]},
+            {"id":1824, "colors":["golden"]},
+            {"id":1825, "colors":["black"]},
+            {"id":1826, "colors":["silver","white"]},
+            {"id":1827, "colors":["golden"]},
+            {"id":1828, "colors":["blue"]},
+            {"id":1829, "colors":["pink"]}
+        ], "criteria":{"type":"jobTask", "info":"Estuche (Episodio 26)", "text":"Desbloqueado en la Misión del día\nEstuche"},
+        "releaseDate":"2026-12-04"
+    },
     {
         "groupId":1830, "zone":"torso", "category":"top", "security":"06ba72889f4971ce", "multiLayered":false, "layerBehavior":"normal",
         "name":"Bustier",
@@ -3392,7 +3478,24 @@
         ], "criteria":{"type":"jobTask", "name":"Cuaderno", "text":"Desbloqueado en la Misión del día\nCuaderno"},
         "releaseDate":"2026-01-30"
     },
-
+    {
+        "groupId":1910, "zone":"torso", "category":"top", "security":"680006f0f4d13b8d", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Top",
+        "outfitName":"Kitty Girl",
+        "variations":[
+            {"id":1910, "colors":["white","multi"]},
+            {"id":1911, "colors":["purple","multi"]},
+            {"id":1912, "colors":["blue","multi"]},
+            {"id":1913, "colors":["pink","multi"]},
+            {"id":1914, "colors":["green","multi"]},
+            {"id":1915, "colors":["yellow","multi"]},
+            {"id":1916, "colors":["blue","multi"]},
+            {"id":1917, "colors":["black","multi"]},
+            {"id":1918, "colors":["pink","multi"]},
+            {"id":1919, "colors":["red","multi"]}
+        ], "criteria":{"type":"jobTask", "info":"Estuche (Episodio 26)", "text":"Desbloqueado en la Misión del día\nEstuche"},
+        "releaseDate":"2026-12-04"
+    },
     {
         "groupId":1920, "zone":"torso", "category":"jacket", "security":"f97d6b35857e0a95", "multiLayered":false, "layerBehavior":"normal",
         "name":"Chaqueta",
@@ -6096,7 +6199,24 @@
         ], "criteria":{"type":"jobTask", "info":"Snacks", "text":"Desbloqueado en la Misión del día\nSnacks"},
         "releaseDate":"2025-12-05"
     },
-
+    {
+        "groupId":3434, "zone":"general", "category":"other", "security":"477ab181f34ee5b3", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Ambiente",
+        "outfitName":"Magical Heart",
+        "variations":[
+            {"id":3434, "colors":["pink"]},
+            {"id":3435, "colors":["pink"]},
+            {"id":3436, "colors":["orange"]},
+            {"id":3437, "colors":["yellow"]},
+            {"id":3438, "colors":["green"]},
+            {"id":3439, "colors":["blue"]},
+            {"id":3440, "colors":["blue"]},
+            {"id":3441, "colors":["purple"]},
+            {"id":3442, "colors":["white"]},
+            {"id":3443, "colors":["black"]}
+        ], "criteria":{"type":"jobTask", "info":"Estuche (Episodio 26)", "text":"Desbloqueado en la Misión del día\nEstuche"},
+        "releaseDate":"2026-12-04"
+    },
     {
         "groupId":3444, "zone":"feet", "category":"socks", "security":"be1bf4a5c3aef65f", "multiLayered":false, "layerBehavior":"normal",
         "name":"Pantys",
@@ -33805,7 +33925,222 @@
         ], "criteria":{"type":"pack", "info":"Black Friday 2026", "text":"Desbloqueado en el Pack exclusivo\nBlack Friday 2026"},
         "releaseDate":"2026-11-27"
     },
-
+    {
+        "groupId":19921, "zone":"feet", "category":"socks", "security":"bd3a485d5de7e450", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Pantys",
+        "outfitName":"Full Throttle!",
+        "variations":[
+            {"id":19921, "colors":["black"]},
+            {"id":19922, "colors":["white"]},
+            {"id":19923, "colors":["red"]},
+            {"id":19924, "colors":["pink"]},
+            {"id":19925, "colors":["yellow"]},
+            {"id":19926, "colors":["brown"]},
+            {"id":19927, "colors":["blue"]},
+            {"id":19928, "colors":["green"]},
+            {"id":19929, "colors":["purple"]},
+            {"id":19930, "colors":["orange"]}
+        ], "criteria":{"type":"episode", "info":"26", "text":"Desbloqueado en el episodio 26"},
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":19931, "zone":"feet", "category":"shoes", "security":"b5aadaba2e5f410b", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Deportivas",
+        "outfitName":"Full Throttle!",
+        "variations":[
+            {"id":19931, "colors":["black","yellow"]},
+            {"id":19932, "colors":["black","blue"]},
+            {"id":19933, "colors":["black","grey"]},
+            {"id":19934, "colors":["black","white"]},
+            {"id":19935, "colors":["black","pink"]},
+            {"id":19936, "colors":["black","red"]},
+            {"id":19937, "colors":["black","purple"]},
+            {"id":19938, "colors":["black","orange"]},
+            {"id":19939, "colors":["black","blue"]},
+            {"id":19940, "colors":["black","green"]}
+        ], "criteria":{"type":"episode", "info":"26", "text":"Desbloqueado en el episodio 26"},
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":19941, "zone":"torso", "category":"top", "security":"296cd69dc996a166", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Top",
+        "outfitName":"Full Throttle!",
+        "variations":[
+            {"id":19941, "colors":["brown","blue"]},
+            {"id":19942, "colors":["blue","white"]},
+            {"id":19943, "colors":["black","red"]},
+            {"id":19944, "colors":["grey","white"]},
+            {"id":19945, "colors":["pink","blue"]},
+            {"id":19946, "colors":["red","black"]},
+            {"id":19947, "colors":["purple","blue"]},
+            {"id":19948, "colors":["yellow","red"]},
+            {"id":19949, "colors":["blue","green"]},
+            {"id":19950, "colors":["brown","green"]}
+        ], "criteria":{"type":"episode", "info":"26", "text":"Desbloqueado en el episodio 26"},
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":19951, "zone":"torso_waistToKnee", "category":"dress", "security":"387c9d13aeb79bd1", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Vestido",
+        "outfitName":"Full Throttle!",
+        "variations":[
+            {"id":19951, "colors":["black","yellow"]},
+            {"id":19952, "colors":["white","blue"]},
+            {"id":19953, "colors":["red","black"]},
+            {"id":19954, "colors":["pink","white"]},
+            {"id":19955, "colors":["yellow","pink"]},
+            {"id":19956, "colors":["brown","red"]},
+            {"id":19957, "colors":["blue","purple"]},
+            {"id":19958, "colors":["green","orange"]},
+            {"id":19959, "colors":["purple","grey"]},
+            {"id":19960, "colors":["orange","blue","green"]}
+        ], "criteria":{"type":"episode", "info":"26", "text":"Desbloqueado en el episodio 26"},
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":19961, "zone":"torso", "category":"jacket", "security":"a8f3c04dc7236ee5", "multiLayered":true, "layerBehavior":"backInFront",
+        "name":"Jersey",
+        "outfitName":"Full Throttle!",
+        "variations":[
+            {"id":19961, "colors":["black","yellow"]},
+            {"id":19962, "colors":["black","blue"]},
+            {"id":19963, "colors":["black","white"]},
+            {"id":19964, "colors":["black","white"]},
+            {"id":19965, "colors":["black","pink"]},
+            {"id":19966, "colors":["black","red"]},
+            {"id":19967, "colors":["black","purple"]},
+            {"id":19968, "colors":["black","brown"]},
+            {"id":19969, "colors":["black","blue"]},
+            {"id":19970, "colors":["black","green"]}
+        ], "criteria":{"type":"episode", "info":"26", "text":"Desbloqueado en el episodio 26"},
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":19971, "zone":"arms", "category":"bag", "security":"2ca23488a3fe764b", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Bolso",
+        "outfitName":"Full Throttle!",
+        "variations":[
+            {"id":19971, "colors":["black","white"]},
+            {"id":19972, "colors":["purple","white"]},
+            {"id":19973, "colors":["red","black"]},
+            {"id":19974, "colors":["pink","green"]},
+            {"id":19975, "colors":["yellow","blue"]},
+            {"id":19976, "colors":["brown"]},
+            {"id":19977, "colors":["blue","white"]},
+            {"id":19978, "colors":["green","brown"]},
+            {"id":19979, "colors":["purple","grey"]},
+            {"id":19980, "colors":["orange","pink"]}
+        ], "criteria":{"type":"episode", "info":"26", "text":"Desbloqueado en el episodio 26"},
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":19981, "zone":"feet", "category":"shoes", "security":"73dd6fe397076734", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Botas",
+        "outfitName":"On the Grid",
+        "variations":[
+            {"id":19981, "colors":["black","white","golden"]},
+            {"id":19982, "colors":["brown","white","golden"]},
+            {"id":19983, "colors":["pink","white","golden"]},
+            {"id":19984, "colors":["blue","white","golden"]},
+            {"id":19985, "colors":["green","black","golden"]},
+            {"id":19986, "colors":["yellow","black","silver"]},
+            {"id":19987, "colors":["grey","white","silver"]},
+            {"id":19988, "colors":["brown","black","silver"]},
+            {"id":19989, "colors":["red","black","silver"]},
+            {"id":19990, "colors":["purple","white","silver"]}
+        ], "criteria":{"type":"episode", "info":"26", "text":"Desbloqueado en el episodio 26"},
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":19991, "zone":"waistToKnee", "category":"pants", "security":"42dd6edcb8ddb193", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Jeans",
+        "outfitName":"On the Grid",
+        "variations":[
+            {"id":19991, "colors":["blue"]},
+            {"id":19992, "colors":["blue"]},
+            {"id":19993, "colors":["green"]},
+            {"id":19994, "colors":["grey"]},
+            {"id":19995, "colors":["brown"]},
+            {"id":19996, "colors":["black","grey"]},
+            {"id":19997, "colors":["white"]},
+            {"id":19998, "colors":["yellow"]},
+            {"id":19999, "colors":["red"]},
+            {"id":20000, "colors":["purple"]}
+        ], "criteria":{"type":"episode", "info":"26", "text":"Desbloqueado en el episodio 26"},
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":20001, "zone":"torso", "category":"top", "security":"d55242b77d31c97f", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Camiseta",
+        "outfitName":"On the Grid",
+        "variations":[
+            {"id":20001, "colors":["black","white"]},
+            {"id":20002, "colors":["brown","white"]},
+            {"id":20003, "colors":["pink","white"]},
+            {"id":20004, "colors":["blue","white"]},
+            {"id":20005, "colors":["green","black"]},
+            {"id":20006, "colors":["yellow","black"]},
+            {"id":20007, "colors":["white","grey"]},
+            {"id":20008, "colors":["brown","black"]},
+            {"id":20009, "colors":["red","black"]},
+            {"id":20010, "colors":["white","purple"]}
+        ], "criteria":{"type":"episode", "info":"26", "text":"Desbloqueado en el episodio 26"},
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":20011, "zone":"torso", "category":"jacket", "security":"77efaa1f400930c3", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Chaqueta",
+        "outfitName":"On the Grid",
+        "variations":[
+            {"id":20011, "colors":["black","golden"]},
+            {"id":20012, "colors":["brown","golden"]},
+            {"id":20013, "colors":["pink","golden"]},
+            {"id":20014, "colors":["blue","golden"]},
+            {"id":20015, "colors":["green","golden"]},
+            {"id":20016, "colors":["yellow","silver"]},
+            {"id":20017, "colors":["grey","silver"]},
+            {"id":20018, "colors":["brown","silver"]},
+            {"id":20019, "colors":["red","silver"]},
+            {"id":20020, "colors":["purple","silver"]}
+        ], "criteria":{"type":"episode", "info":"26", "text":"Desbloqueado en el episodio 26"},
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":20021, "zone":"arms", "category":"armAccessory", "security":"6deb7e73cd20f6cd", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Pulsera",
+        "outfitName":"On the Grid",
+        "variations":[
+            {"id":20021, "colors":["black","white","golden"]},
+            {"id":20022, "colors":["brown","white","golden"]},
+            {"id":20023, "colors":["pink","white","golden"]},
+            {"id":20024, "colors":["blue","white","golden"]},
+            {"id":20025, "colors":["green","black","golden"]},
+            {"id":20026, "colors":["yellow","black","silver"]},
+            {"id":20027, "colors":["grey","white","silver"]},
+            {"id":20028, "colors":["brown","black","silver"]},
+            {"id":20029, "colors":["red","black","silver"]},
+            {"id":20030, "colors":["purple","white","silver"]}
+        ], "criteria":{"type":"episode", "info":"26", "text":"Desbloqueado en el episodio 26"},
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":20031, "zone":"arms", "category":"bag", "security":"7368fda4fbe0495e", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Bolso",
+        "outfitName":"On the Grid",
+        "variations":[
+            {"id":20031, "colors":["black","white","golden"]},
+            {"id":20032, "colors":["brown","white","golden"]},
+            {"id":20033, "colors":["pink","white","golden"]},
+            {"id":20034, "colors":["blue","white","golden"]},
+            {"id":20035, "colors":["green","black","golden"]},
+            {"id":20036, "colors":["yellow","black","silver"]},
+            {"id":20037, "colors":["grey","white","silver"]},
+            {"id":20038, "colors":["brown","black","silver"]},
+            {"id":20039, "colors":["red","black","silver,"]},
+            {"id":20040, "colors":["purple","white","silver"]}
+        ], "criteria":{"type":"episode", "info":"26", "text":"Desbloqueado en el episodio 26"},
+        "releaseDate":"2026-12-04"
+    },
     {
         "groupId":20041, "zone":"feet", "category":"shoes", "security":"af9fe2c55a2ad473", "multiLayered":false, "layerBehavior":"normal",
         "name":"Sandalias Geta",
@@ -33913,5 +34248,187 @@
             {"id":20100, "colors":["red"]}
         ], "criteria":{"type":"calendar", "info":"2026-33", "text":"Desbloqueado en el calendario\nN°33 - 2026"},
         "releaseDate":"2026-11-27"
+    },
+
+    {
+        "groupId":20233, "zone":"feet", "category":"socks", "security":"fa3a6f44dcb71977", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Calcetines",
+        "outfitName":"Cosy Winter Night",
+        "variations":[
+            {"id":20233, "colors":["brown","red"]},
+            {"id":20234, "colors":["purple","pink"]},
+            {"id":20235, "colors":["blue"]},
+            {"id":20236, "colors":["brown","yellow"]},
+            {"id":20237, "colors":["pink","purple"]},
+            {"id":20238, "colors":["brown","red"]},
+            {"id":20239, "colors":["black","purple"]},
+            {"id":20240, "colors":["orange","green"]},
+            {"id":20241, "colors":["orange","green"]},
+            {"id":20242, "colors":["white","blue"]}
+        ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-15"
+    },
+    {
+        "groupId":20243, "zone":"arms", "category":"gloves", "security":"a1623004c01d694c", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Manoplas",
+        "outfitName":"Cosy Winter Night",
+        "variations":[
+            {"id":20243, "colors":["brown"]},
+            {"id":20244, "colors":["pink"]},
+            {"id":20245, "colors":["blue"]},
+            {"id":20246, "colors":["brown"]},
+            {"id":20247, "colors":["purple"]},
+            {"id":20248, "colors":["red"]},
+            {"id":20249, "colors":["black"]},
+            {"id":20250, "colors":["orange"]},
+            {"id":20251, "colors":["green"]},
+            {"id":20252, "colors":["white"]}
+        ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-15"
+    },
+    {
+        "groupId":20253, "zone":"feet", "category":"shoes", "security":"30154f398d89d4c5", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Zapatillas",
+        "outfitName":"Cosy Winter Night",
+        "variations":[
+            {"id":20253, "colors":["red"]},
+            {"id":20254, "colors":["pink"]},
+            {"id":20255, "colors":["blue"]},
+            {"id":20256, "colors":["yellow"]},
+            {"id":20257, "colors":["purple"]},
+            {"id":20258, "colors":["brown","pink"]},
+            {"id":20259, "colors":["black"]},
+            {"id":20260, "colors":["orange"]},
+            {"id":20261, "colors":["green"]},
+            {"id":20262, "colors":["white"]}
+        ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-15"
+    },
+    {
+        "groupId":20263, "zone":"waistToKnee", "category":"pants", "security":"29a67ddd5b6c0a10", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Pantalones",
+        "outfitName":"Cosy Winter Night",
+        "variations":[
+            {"id":20263, "colors":["brown","red"]},
+            {"id":20264, "colors":["purple","pink"]},
+            {"id":20265, "colors":["blue"]},
+            {"id":20266, "colors":["yellow","brown"]},
+            {"id":20267, "colors":["pink","purple"]},
+            {"id":20268, "colors":["brown","red"]},
+            {"id":20269, "colors":["black","purple"]},
+            {"id":20270, "colors":["green","orange"]},
+            {"id":20271, "colors":["green","orange"]},
+            {"id":20272, "colors":["white","blue"]}
+        ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-15"
+    },
+    {
+        "groupId":20273, "zone":"torso", "category":"top", "security":"0f99923800ebdd22", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Rebeca",
+        "outfitName":"Cosy Winter Night",
+        "variations":[
+            {"id":20273, "colors":["red"]},
+            {"id":20274, "colors":["pink"]},
+            {"id":20275, "colors":["blue"]},
+            {"id":20276, "colors":["yellow"]},
+            {"id":20277, "colors":["purple"]},
+            {"id":20278, "colors":["brown"]},
+            {"id":20279, "colors":["black"]},
+            {"id":20280, "colors":["orange"]},
+            {"id":20281, "colors":["green"]},
+            {"id":20282, "colors":["white"]}
+        ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-15"
+    },
+    {
+        "groupId":20283, "zone":"head", "category":"faceAccessory", "security":"b3964cdf8ecab4ff", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Parches Para Ojos",
+        "outfitName":"Cosy Winter Night",
+        "variations":[
+            {"id":20283, "colors":["brown"]},
+            {"id":20284, "colors":["purple"]},
+            {"id":20285, "colors":["blue"]},
+            {"id":20286, "colors":["yellow"]},
+            {"id":20287, "colors":["pink"]},
+            {"id":20288, "colors":["red"]},
+            {"id":20289, "colors":["grey"]},
+            {"id":20290, "colors":["green"]},
+            {"id":20291, "colors":["orange"]},
+            {"id":20292, "colors":["white"]}
+        ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-15"
+    },
+    {
+        "groupId":20293, "zone":"head", "category":"faceAccessory", "security":"382d7ad0ff592d33", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Gafas",
+        "outfitName":"Cosy Winter Night",
+        "variations":[
+            {"id":20293, "colors":["brown"]},
+            {"id":20294, "colors":["purple"]},
+            {"id":20295, "colors":["blue"]},
+            {"id":20296, "colors":["brown"]},
+            {"id":20297, "colors":["pink"]},
+            {"id":20298, "colors":["red"]},
+            {"id":20299, "colors":["black"]},
+            {"id":20300, "colors":["green"]},
+            {"id":20301, "colors":["orange"]},
+            {"id":20302, "colors":["grey"]}
+        ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-15"
+    },
+    {
+        "groupId":20303, "zone":"head", "category":"hat", "security":"0093fc907087bcd8", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Capucha",
+        "outfitName":"Cosy Winter Night",
+        "variations":[
+            {"id":20303, "colors":["red"]},
+            {"id":20304, "colors":["pink"]},
+            {"id":20305, "colors":["blue"]},
+            {"id":20306, "colors":["yellow"]},
+            {"id":20307, "colors":["purple"]},
+            {"id":20308, "colors":["brown"]},
+            {"id":20309, "colors":["black"]},
+            {"id":20310, "colors":["orange"]},
+            {"id":20311, "colors":["green"]},
+            {"id":20312, "colors":["white"]}
+        ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-15"
+    },
+
+    {
+        "groupId":20313, "zone":"arms", "category":"bag", "security":"39ff18ec25461423", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Vaso",
+        "outfitName":"Cosy Winter Night",
+        "variations":[
+            {"id":20313, "colors":["red","green"]},
+            {"id":20314, "colors":["purple","pink"]},
+            {"id":20315, "colors":["blue"]},
+            {"id":20316, "colors":["yellow"]},
+            {"id":20317, "colors":["purple","pink"]},
+            {"id":20318, "colors":["red","brown"]},
+            {"id":20319, "colors":["black","purple"]},
+            {"id":20320, "colors":["orange","green"]},
+            {"id":20321, "colors":["orange","green"]},
+            {"id":20322, "colors":["white","blue"]}
+        ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-15"
+    },
+    {
+        "groupId":20323, "zone":"torso", "category":"jacket", "security":"d59b9accd3c1aede", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Manta",
+        "outfitName":"Cosy Winter Night",
+        "variations":[
+            {"id":20323, "colors":["brown","red"]},
+            {"id":20324, "colors":["purple","pink"]},
+            {"id":20325, "colors":["blue"]},
+            {"id":20326, "colors":["brown","yellow"]},
+            {"id":20327, "colors":["pink","purple"]},
+            {"id":20328, "colors":["brown","red"]},
+            {"id":20329, "colors":["black","purple"]},
+            {"id":20330, "colors":["orange","green"]},
+            {"id":20331, "colors":["orange","green"]},
+            {"id":20332, "colors":["white","blue"]}
+        ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-15"
     }
 ]

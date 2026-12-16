@@ -789,7 +789,12 @@
         "roomName":"What the F***?",
         "criteria":{"type":"jobTask", "info":"Cuaderno", "text":"Desbloqueado en la Misión del día\nCuaderno"}
     },
-
+    {
+        "id":122, "roomId":36, "slot":"slot1", "releaseDate":"2026-12-04", "light":false, "security":"bc1a69e2c5c878ba",
+        "name":"Cortina",
+        "roomName":"What the F***?",
+        "criteria":{"type":"jobTask", "info":"Estuche (Episodio 26)", "text":"Desbloqueado en la Misión del día\nEstuche"}
+    },
     {
         "id":123, "roomId":37, "slot":"background", "releaseDate":"2025-05-30", "light":true, "security":"7089d75b0651ca70",
         "name":"Paredes",
@@ -806,7 +811,12 @@
         "roomName":"Quirky Pastels",
         "criteria":{"type":"jobTask", "info":"Snacks", "text":"Desbloqueado en la Misión del día\nSnacks"}
     },
-
+    {
+        "id":125, "roomId":37, "slot":"slot4", "releaseDate":"2026-12-04", "light":false, "security":"91746f10e799b3b5",
+        "name":"Mesa auxiliar",
+        "roomName":"Quirky Pastels",
+        "criteria":{"type":"jobTask", "info":"Estuche (Episodio 26)", "text":"Desbloqueado en la Misión del día\nEstuche"}
+    },
     {
         "id":126, "roomId":37, "slot":"slot3", "releaseDate":"2025-12-05", "light":false, "security":"8093326867666f51",
         "name":"Sillón",
@@ -967,14 +977,24 @@
         "roomName":"Rock n' Wild",
         "criteria":{"type":"jobTask", "info":"Teléfono", "text":"Desbloqueado en la Misión del día\nTeléfono"}
     },
-
+    {
+        "id":150, "roomId":41, "slot":"slot3", "releaseDate":"2026-12-04", "light":false, "security":"526114e0d51ce1dc",
+        "name":"Pletina vinilo",
+        "roomName":"Rock n' Wild",
+        "criteria":{"type":"jobTask", "info":"Estuche (Episodio 26)", "text":"Desbloqueado en la Misión del día\nEstuche"}
+    },
     {
         "id":151, "roomId":41, "slot":"slot2", "releaseDate":"2026-01-30", "light":true, "security":"faa8c506700d98a0",
         "name":"Mesa de billar",
         "roomName":"Rock n' Wild",
         "criteria":{"type":"jobTask", "info":"Cuaderno", "text":"Desbloqueado en la Misión del día\nCuaderno"}
     },
-
+    {
+        "id":152, "roomId":41, "slot":"slot1", "releaseDate":"2026-12-04", "light":true, "security":"3985704737cb2b33",
+        "name":"Bar",
+        "roomName":"Rock n' Wild",
+        "criteria":{"type":"jobTask", "info":"Estuche (Episodio 26)", "text":"Desbloqueado en la Misión del día\nEstuche"}
+    },
     {
         "id":153, "roomId":42, "slot":"background", "releaseDate":"2024-04-17", "light":true, "security":"6b8af3fa1e2ee135",
         "name":"Paredes",
