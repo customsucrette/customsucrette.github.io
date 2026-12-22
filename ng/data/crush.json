@@ -185,5 +185,13 @@
     {"id":437, "crushName":"Devon", "security":"fa802ea1ca3095ea", "info":"Devon_shirtless_HW26"},
 
     {"id":438, "crushName":"Thomas", "security":"ac3215def43dfe6b", "info":"Thomas_HW26"},
-    {"id":439, "crushName":"Thomas", "security":"5b6ea43dd70e7562", "info":"Thomas_shirtless_HW26"}
+    {"id":439, "crushName":"Thomas", "security":"5b6ea43dd70e7562", "info":"Thomas_shirtless_HW26"},
+
+    {"id":448, "crushName":"Devon", "security":"f98c25414a9d2707", "info":"Devon_Christmas26"},
+
+    {"id":456, "crushName":"Roy", "security":"634a4be15a495eaa", "info":"Roy_Christmas26"},
+    {"id":457, "crushName":"Jason", "security":"5206399e64e221b9", "info":"Jason_Christmas26"},
+    {"id":458, "crushName":"Thomas", "security":"5a90c0329c10bf64", "info":"Thomas_Christmas26"},
+
+    {"id":460, "crushName":"Amanda", "security":"9cf6f7fb1668710c", "info":"Amanda_Christmas26"}
 ]

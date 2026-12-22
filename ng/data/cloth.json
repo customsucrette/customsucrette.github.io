@@ -34249,7 +34249,215 @@
         ], "criteria":{"type":"calendar", "info":"2026-33", "text":"Desbloqueado en el calendario\nN°33 - 2026"},
         "releaseDate":"2026-11-27"
     },
+    {
+        "groupId":20101, "zone":"feet", "category":"shoes", "security":"237d81a7120a1314", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Botines",
+        "outfitName":"Christmas on Ice",
+        "variations":[
+            {"id":20101, "colors":["brown"]},
+            {"id":20102, "colors":["black"]},
+            {"id":20103, "colors":["grey"]},
+            {"id":20104, "colors":["white"]},
+            {"id":20105, "colors":["red"]},
+            {"id":20106, "colors":["blue"]},
+            {"id":20107, "colors":["pink"]},
+            {"id":20108, "colors":["green"]},
+            {"id":20109, "colors":["purple"]},
+            {"id":20110, "colors":["yellow"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20111, "zone":"waistToKnee", "category":"pants", "security":"2a9046be36b74dbf", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Pantalones",
+        "outfitName":"Christmas on Ice",
+        "variations":[
+            {"id":20111, "colors":["red"]},
+            {"id":20112, "colors":["purple"]},
+            {"id":20113, "colors":["brown"]},
+            {"id":20114, "colors":["grey"]},
+            {"id":20115, "colors":["black"]},
+            {"id":20116, "colors":["green"]},
+            {"id":20117, "colors":["white"]},
+            {"id":20118, "colors":["yellow"]},
+            {"id":20119, "colors":["blue"]},
+            {"id":20120, "colors":["pink"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20121, "zone":"torso", "category":"top", "security":"9026515aee37d898", "multiLayered":true, "layerBehavior":"backInFront",
+        "name":"Jersey",
+        "outfitName":"Christmas on Ice",
+        "variations":[
+            {"id":20121, "colors":["white"]},
+            {"id":20122, "colors":["red"]},
+            {"id":20123, "colors":["purple"]},
+            {"id":20124, "colors":["blue"]},
+            {"id":20125, "colors":["green"]},
+            {"id":20126, "colors":["yellow"]},
+            {"id":20127, "colors":["brown"]},
+            {"id":20128, "colors":["pink"]},
+            {"id":20129, "colors":["black"]},
+            {"id":20130, "colors":["grey"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20131, "zone":"torso", "category":"jacket", "security":"e49e3b1b0d4e594d", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Abrigo",
+        "outfitName":"Christmas on Ice",
+        "variations":[
+            {"id":20131, "colors":["brown"]},
+            {"id":20132, "colors":["brown","black"]},
+            {"id":20133, "colors":["brown","grey"]},
+            {"id":20134, "colors":["brown","white"]},
+            {"id":20135, "colors":["brown","red"]},
+            {"id":20136, "colors":["brown","blue"]},
+            {"id":20137, "colors":["brown","pink"]},
+            {"id":20138, "colors":["brown","green"]},
+            {"id":20139, "colors":["brown","purple"]},
+            {"id":20140, "colors":["brown","yellow"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20141, "zone":"face", "category":"neckAccessory", "security":"dda5c57eeb1894cc", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Bufanda",
+        "outfitName":"Christmas on Ice",
+        "variations":[
+            {"id":20141, "colors":["red"]},
+            {"id":20142, "colors":["purple"]},
+            {"id":20143, "colors":["brown"]},
+            {"id":20144, "colors":["grey"]},
+            {"id":20145, "colors":["black"]},
+            {"id":20146, "colors":["green"]},
+            {"id":20147, "colors":["white"]},
+            {"id":20148, "colors":["yellow"]},
+            {"id":20149, "colors":["blue"]},
+            {"id":20150, "colors":["pink"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20151, "zone":"arms", "category":"bag", "security":"ec14011546558b44", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Patines",
+        "outfitName":"Christmas on Ice",
+        "variations":[
+            {"id":20151, "colors":["white"]},
+            {"id":20152, "colors":["red"]},
+            {"id":20153, "colors":["purple"]},
+            {"id":20154, "colors":["blue"]},
+            {"id":20155, "colors":["green"]},
+            {"id":20156, "colors":["yellow"]},
+            {"id":20157, "colors":["brown"]},
+            {"id":20158, "colors":["pink"]},
+            {"id":20159, "colors":["black"]},
+            {"id":20160, "colors":["grey"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20161, "zone":"head", "category":"wig", "security":"ed6c8e5775a01a7f", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Peluca",
+        "outfitName":"Christmas on Ice",
+        "variations":[
+            {"id":20161, "colors":["brown","red"]},
+            {"id":20162, "colors":["white","red"]},
+            {"id":20163, "colors":["black","red"]},
+            {"id":20164, "colors":["blue","red"]},
+            {"id":20165, "colors":["blue","red"]},
+            {"id":20166, "colors":["purple","red"]},
+            {"id":20167, "colors":["red","black"]},
+            {"id":20168, "colors":["red","yellow"]},
+            {"id":20169, "colors":["red","orange"]},
+            {"id":20170, "colors":["red","pink"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20171, "zone":"head", "category":"hat", "security":"b26f48325118dc92", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Gorra",
+        "outfitName":"Christmas on Ice",
+        "variations":[
+            {"id":20171, "colors":["brown"]},
+            {"id":20172, "colors":["black"]},
+            {"id":20173, "colors":["grey"]},
+            {"id":20174, "colors":["white"]},
+            {"id":20175, "colors":["red"]},
+            {"id":20176, "colors":["blue"]},
+            {"id":20177, "colors":["pink"]},
+            {"id":20178, "colors":["green"]},
+            {"id":20179, "colors":["purple"]},
+            {"id":20180, "colors":["yellow"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-22"
+    },
 
+    {
+        "groupId":20193, "zone":"arms", "category":"bag", "security":"384b0d9d8558fb25", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Bastón de caramelo",
+        "outfitName":"Mini Peppermint Dream",
+        "variations":[
+            {"id":20193, "colors":["white","red","pink"]},
+            {"id":20194, "colors":["white","red","green"]},
+            {"id":20195, "colors":["white","blue","green"]},
+            {"id":20196, "colors":["white","black","purple"]},
+            {"id":20197, "colors":["white","pink","green"]},
+            {"id":20198, "colors":["white","blue","pink"]},
+            {"id":20199, "colors":["white","yellow","orange"]},
+            {"id":20200, "colors":["white","purple","pink"]},
+            {"id":20201, "colors":["white","brown","orange"]},
+            {"id":20202, "colors":["white","yellow","blue"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nMini Peppermint Dream (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20203, "zone":"torso_waistToKnee", "category":"dress", "security":"98f5661c4cf6038a", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Vestido",
+        "outfitName":"Mini Peppermint Dream",
+        "variations":[
+            {"id":20203, "colors":["white","red","silver"]},
+            {"id":20204, "colors":["white","red","green"]},
+            {"id":20205, "colors":["white","blue","green"]},
+            {"id":20206, "colors":["white","black","red"]},
+            {"id":20207, "colors":["white","pink","red"]},
+            {"id":20208, "colors":["white","pink","blue"]},
+            {"id":20209, "colors":["yellow","red","orange"]},
+            {"id":20210, "colors":["purple","white","pink"]},
+            {"id":20211, "colors":["brown","yellow"]},
+            {"id":20212, "colors":["blue","green","yellow"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nMini Peppermint Dream (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20213, "zone":"head", "category":"wig", "security":"84c111ec8020a3dd", "multiLayered":true, "layerBehavior":"backInFront",
+        "name":"Peluca",
+        "outfitName":"Mini Peppermint Dream",
+        "variations":[
+            {"id":20213, "colors":["white","red"]},
+            {"id":20214, "colors":["green","red"]},
+            {"id":20215, "colors":["white","blue"]},
+            {"id":20216, "colors":["black","red"]},
+            {"id":20217, "colors":["pink","red"]},
+            {"id":20218, "colors":["pink","blue"]},
+            {"id":20219, "colors":["white","yellow"]},
+            {"id":20220, "colors":["purple"]},
+            {"id":20221, "colors":["orange","brown"]},
+            {"id":20222, "colors":["yellow","blue","green"]},
+            {"id":20223, "colors":["brown"]},
+            {"id":20224, "colors":["white"]},
+            {"id":20225, "colors":["black"]},
+            {"id":20226, "colors":["blue"]},
+            {"id":20227, "colors":["blue"]},
+            {"id":20228, "colors":["purple"]},
+            {"id":20229, "colors":["red"]},
+            {"id":20230, "colors":["yellow"]},
+            {"id":20231, "colors":["orange"]},
+            {"id":20232, "colors":["pink"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nMini Peppermint Dream (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
     {
         "groupId":20233, "zone":"feet", "category":"socks", "security":"fa3a6f44dcb71977", "multiLayered":false, "layerBehavior":"normal",
         "name":"Calcetines",
@@ -34430,5 +34638,404 @@
             {"id":20332, "colors":["white","blue"]}
         ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
         "releaseDate":"2026-12-15"
+    },
+    {
+        "groupId":20333, "zone":"general", "category":"skin", "security":"4d8efe44686dc75c", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Piel",
+        "outfitName":"Polar Borealis",
+        "variations":[
+            {"id":20333, "colors":["blue"]},
+            {"id":20334, "colors":["purple"]},
+            {"id":20335, "colors":["black"]},
+            {"id":20336, "colors":["white"]},
+            {"id":20337, "colors":["red"]},
+            {"id":20338, "colors":["green"]},
+            {"id":20339, "colors":["pink"]},
+            {"id":20340, "colors":["orange"]},
+            {"id":20341, "colors":["grey"]},
+            {"id":20342, "colors":["multi","purple","yellow"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20343, "zone":"general", "category":"tattoo", "security":"744344008b10a58f", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Galaxia",
+        "outfitName":"Polar Borealis",
+        "variations":[
+            {"id":20343, "colors":["green"]},
+            {"id":20344, "colors":["yellow"]},
+            {"id":20345, "colors":["white"]},
+            {"id":20346, "colors":["purple"]},
+            {"id":20347, "colors":["black"]},
+            {"id":20348, "colors":["orange"]},
+            {"id":20349, "colors":["blue"]},
+            {"id":20350, "colors":["red"]},
+            {"id":20351, "colors":["blue"]},
+            {"id":20352, "colors":["pink"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20353, "zone":"general", "category":"tattoo", "security":"311aecfd79393998", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Galaxia",
+        "outfitName":"Polar Borealis",
+        "variations":[
+            {"id":20353, "colors":["green"]},
+            {"id":20354, "colors":["yellow"]},
+            {"id":20355, "colors":["white"]},
+            {"id":20356, "colors":["purple"]},
+            {"id":20357, "colors":["black"]},
+            {"id":20358, "colors":["orange"]},
+            {"id":20359, "colors":["blue"]},
+            {"id":20360, "colors":["red"]},
+            {"id":20361, "colors":["blue"]},
+            {"id":20362, "colors":["pink"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20363, "zone":"feet", "category":"shoes", "security":"e7986ea259f69e0b", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Zapatos de tacón",
+        "outfitName":"Polar Borealis",
+        "variations":[
+            {"id":20363, "colors":["blue"]},
+            {"id":20364, "colors":["pink"]},
+            {"id":20365, "colors":["black"]},
+            {"id":20366, "colors":["white"]},
+            {"id":20367, "colors":["red"]},
+            {"id":20368, "colors":["green"]},
+            {"id":20369, "colors":["purple"]},
+            {"id":20370, "colors":["brown","yellow"]},
+            {"id":20371, "colors":["grey"]},
+            {"id":20372, "colors":["green"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20373, "zone":"arms", "category":"armAccessory", "security":"9d664f4468635aff", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Capa de gasa",
+        "outfitName":"Polar Borealis",
+        "variations":[
+            {"id":20373, "colors":["blue","golden"]},
+            {"id":20374, "colors":["pink","golden"]},
+            {"id":20375, "colors":["black","silver"]},
+            {"id":20376, "colors":["white","golden"]},
+            {"id":20377, "colors":["red","silver"]},
+            {"id":20378, "colors":["green","golden"]},
+            {"id":20379, "colors":["purple","silver"]},
+            {"id":20380, "colors":["brown","silver","yellow"]},
+            {"id":20381, "colors":["grey","golden"]},
+            {"id":20382, "colors":["green","golden"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20383, "zone":"torso_waistToKnee", "category":"dress", "security":"8e6d92dd770eb5ad", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Vestido",
+        "outfitName":"Polar Borealis",
+        "variations":[
+            {"id":20383, "colors":["blue","golden"]},
+            {"id":20384, "colors":["pink","golden"]},
+            {"id":20385, "colors":["black","silver"]},
+            {"id":20386, "colors":["white","golden"]},
+            {"id":20387, "colors":["red","silver"]},
+            {"id":20388, "colors":["green","golden"]},
+            {"id":20389, "colors":["purple","silver"]},
+            {"id":20390, "colors":["brown","silver","yellow"]},
+            {"id":20391, "colors":["grey","golden"]},
+            {"id":20392, "colors":["green","golden"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20393, "zone":"torso_waistToKnee", "category":"waist", "security":"6c683517e8d13877", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Gasas",
+        "outfitName":"Polar Borealis",
+        "variations":[
+            {"id":20393, "colors":["blue","golden"]},
+            {"id":20394, "colors":["pink","golden"]},
+            {"id":20395, "colors":["black","silver"]},
+            {"id":20396, "colors":["white","golden"]},
+            {"id":20397, "colors":["red","silver"]},
+            {"id":20398, "colors":["green","golden"]},
+            {"id":20399, "colors":["purple","silver"]},
+            {"id":20400, "colors":["brown","silver","yellow"]},
+            {"id":20401, "colors":["grey","golden"]},
+            {"id":20402, "colors":["green","golden"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20403, "zone":"head", "category":"wig", "security":"180e0d7edae0024d", "multiLayered":true, "layerBehavior":"backInFront",
+        "name":"Peluca",
+        "outfitName":"Polar Borealis",
+        "variations":[
+            {"id":20403, "colors":["green","purple"]},
+            {"id":20404, "colors":["yellow","blue"]},
+            {"id":20405, "colors":["black","white"]},
+            {"id":20406, "colors":["purple","blue"]},
+            {"id":20407, "colors":["yellow","orange"]},
+            {"id":20408, "colors":["red","yellow"]},
+            {"id":20409, "colors":["white","grey"]},
+            {"id":20410, "colors":["black","red"]},
+            {"id":20411, "colors":["blue","pink"]},
+            {"id":20412, "colors":["pink","purple"]},
+            {"id":20413, "colors":["brown"]},
+            {"id":20414, "colors":["white"]},
+            {"id":20415, "colors":["black"]},
+            {"id":20416, "colors":["blue"]},
+            {"id":20417, "colors":["blue"]},
+            {"id":20418, "colors":["purple"]},
+            {"id":20419, "colors":["red"]},
+            {"id":20420, "colors":["yellow"]},
+            {"id":20421, "colors":["orange"]},
+            {"id":20422, "colors":["pink"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20423, "zone":"head", "category":"hat", "security":"d7619a910c47711a", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Capucha",
+        "outfitName":"Polar Borealis",
+        "variations":[
+            {"id":20423, "colors":["blue","golden"]},
+            {"id":20424, "colors":["pink","golden"]},
+            {"id":20425, "colors":["black","silver"]},
+            {"id":20426, "colors":["white","golden"]},
+            {"id":20427, "colors":["red","silver"]},
+            {"id":20428, "colors":["green","golden"]},
+            {"id":20429, "colors":["purple","silver"]},
+            {"id":20430, "colors":["brown","silver","yellow"]},
+            {"id":20431, "colors":["grey","golden"]},
+            {"id":20432, "colors":["green","golden"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20433, "zone":"head", "category":"hat", "security":"e8cadb006978c3f9", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Tocado",
+        "outfitName":"Polar Borealis",
+        "variations":[
+            {"id":20433, "colors":["blue","golden"]},
+            {"id":20434, "colors":["pink","golden"]},
+            {"id":20435, "colors":["black","silver"]},
+            {"id":20436, "colors":["white","golden"]},
+            {"id":20437, "colors":["red","silver"]},
+            {"id":20438, "colors":["green","golden"]},
+            {"id":20439, "colors":["purple","silver"]},
+            {"id":20440, "colors":["yellow","silver"]},
+            {"id":20441, "colors":["grey","golden"]},
+            {"id":20442, "colors":["green","golden"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20443, "zone":"general", "category":"other", "security":"947075a222a7809f", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Aurora boreal",
+        "outfitName":"Polar Borealis",
+        "variations":[
+            {"id":20443, "colors":["blue","green"]},
+            {"id":20444, "colors":["yellow"]},
+            {"id":20445, "colors":["white"]},
+            {"id":20446, "colors":["purple"]},
+            {"id":20447, "colors":["black"]},
+            {"id":20448, "colors":["orange"]},
+            {"id":20449, "colors":["blue"]},
+            {"id":20450, "colors":["red"]},
+            {"id":20451, "colors":["blue"]},
+            {"id":20452, "colors":["pink"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+
+    {
+        "groupId":20486, "zone":"feet", "category":"socks", "security":"18b69dd0a993d359", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Pantys",
+        "outfitName":"Sweet December",
+        "variations":[
+            {"id":20495, "colors":["brown"], "variationNumber":1},
+            {"id":20493, "colors":["red"], "variationNumber":2},
+            {"id":20486, "colors":["blue"], "variationNumber":3},
+            {"id":20487, "colors":["blue"], "variationNumber":4},
+            {"id":20488, "colors":["green"], "variationNumber":5},
+            {"id":20489, "colors":["purple"], "variationNumber":6},
+            {"id":20494, "colors":["pink"], "variationNumber":7},
+            {"id":20490, "colors":["yellow"], "variationNumber":8},
+            {"id":20491, "colors":["black"], "variationNumber":9},
+            {"id":20492, "colors":["white"], "variationNumber":10}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20496, "zone":"feet", "category":"shoes", "security":"7f724ed5ea6a1901", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Botines",
+        "outfitName":"Sweet December",
+        "variations":[
+            {"id":20505, "colors":["brown"], "variationNumber":1},
+            {"id":20498, "colors":["red"], "variationNumber":2},
+            {"id":20499, "colors":["blue"], "variationNumber":3},
+            {"id":20500, "colors":["blue"], "variationNumber":4},
+            {"id":20501, "colors":["green"], "variationNumber":5},
+            {"id":20496, "colors":["purple"], "variationNumber":6},
+            {"id":20502, "colors":["pink"], "variationNumber":7},
+            {"id":20503, "colors":["yellow"], "variationNumber":8},
+            {"id":20497, "colors":["black"], "variationNumber":9},
+            {"id":20504, "colors":["white"], "variationNumber":10}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20506, "zone":"torso_waistToKnee", "category":"dress", "security":"b89906a8b60be173", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Vestido",
+        "outfitName":"Sweet December",
+        "variations":[
+            {"id":20515, "colors":["red"], "variationNumber":1},
+            {"id":20506, "colors":["green"], "variationNumber":2},
+            {"id":20509, "colors":["blue"], "variationNumber":3},
+            {"id":20510, "colors":["pink"], "variationNumber":4},
+            {"id":20511, "colors":["orange"], "variationNumber":5},
+            {"id":20512, "colors":["white"], "variationNumber":6},
+            {"id":20513, "colors":["yellow"], "variationNumber":7},
+            {"id":20514, "colors":["black"], "variationNumber":8},
+            {"id":20507, "colors":["purple"], "variationNumber":9},
+            {"id":20508, "colors":["blue"], "variationNumber":10}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20516, "zone":"torso", "category":"jacket", "security":"cf8a6ee0c971cf5e", "multiLayered":true, "layerBehavior":"backInFront",
+        "name":"Rebeca",
+        "outfitName":"Sweet December",
+        "variations":[
+            {"id":20525, "colors":["red","brown"], "variationNumber":1},
+            {"id":20518, "colors":["green","red"], "variationNumber":2},
+            {"id":20519, "colors":["blue"], "variationNumber":3},
+            {"id":20520, "colors":["pink","blue"], "variationNumber":4},
+            {"id":20521, "colors":["orange","green"], "variationNumber":5},
+            {"id":20522, "colors":["white","purple"], "variationNumber":6},
+            {"id":20523, "colors":["yellow","pink"], "variationNumber":7},
+            {"id":20516, "colors":["red","yellow"], "variationNumber":8},
+            {"id":20524, "colors":["pink","black"], "variationNumber":9},
+            {"id":20517, "colors":["blue","white"], "variationNumber":10}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20526, "zone":"torso", "category":"jacket", "security":"3d91bfecfd60d534", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Capa",
+        "outfitName":"Sweet December",
+        "variations":[
+            {"id":20535, "colors":["brown"], "variationNumber":1},
+            {"id":20526, "colors":["red"], "variationNumber":2},
+            {"id":20527, "colors":["blue"], "variationNumber":3},
+            {"id":20528, "colors":["blue"], "variationNumber":4},
+            {"id":20529, "colors":["green"], "variationNumber":5},
+            {"id":20530, "colors":["purple"], "variationNumber":6},
+            {"id":20531, "colors":["pink"], "variationNumber":7},
+            {"id":20532, "colors":["yellow"], "variationNumber":8},
+            {"id":20533, "colors":["black"], "variationNumber":9},
+            {"id":20534, "colors":["white"], "variationNumber":10}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20536, "zone":"head", "category":"wig", "security":"717961376a9dcd8b", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Peluca",
+        "outfitName":"Sweet December",
+        "variations":[
+            {"id":20545, "colors":["brown"], "variationNumber":1},
+            {"id":20540, "colors":["white"], "variationNumber":2},
+            {"id":20541, "colors":["black"], "variationNumber":3},
+            {"id":20536, "colors":["blue"], "variationNumber":4},
+            {"id":20537, "colors":["blue"], "variationNumber":5},
+            {"id":20542, "colors":["purple"], "variationNumber":6},
+            {"id":20538, "colors":["red"], "variationNumber":7},
+            {"id":20539, "colors":["yellow"], "variationNumber":8},
+            {"id":20543, "colors":["orange"], "variationNumber":9},
+            {"id":20544, "colors":["pink"], "variationNumber":10}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20546, "zone":"torso_waistToKnee", "category":"dress", "security":"1acc289b7fc90f57", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Vestido",
+        "outfitName":"Mini Santa Baby",
+        "variations":[
+            {"id":20546, "colors":["red"]},
+            {"id":20547, "colors":["green"]},
+            {"id":20548, "colors":["blue"]},
+            {"id":20549, "colors":["purple"]},
+            {"id":20550, "colors":["pink"]},
+            {"id":20551, "colors":["green","blue"]},
+            {"id":20552, "colors":["brown"]},
+            {"id":20553, "colors":["yellow"]},
+            {"id":20554, "colors":["black"]},
+            {"id":20555, "colors":["white"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nMini Santa Baby (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20556, "zone":"torso_waistToKnee", "category":"waist", "security":"a05b1cc42bc46901", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Cinturón",
+        "outfitName":"Mini Santa Baby",
+        "variations":[
+            {"id":20556, "colors":["golden","black"]},
+            {"id":20557, "colors":["golden","white"]},
+            {"id":20558, "colors":["silver","blue"]},
+            {"id":20559, "colors":["golden","pink"]},
+            {"id":20560, "colors":["golden","purple"]},
+            {"id":20561, "colors":["silver","green","blue"]},
+            {"id":20562, "colors":["golden","brown"]},
+            {"id":20563, "colors":["silver","brown"]},
+            {"id":20564, "colors":["golden","red"]},
+            {"id":20565, "colors":["golden","green"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nMini Santa Baby (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20566, "zone":"head", "category":"wig", "security":"990140096568c7b8", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Peluca",
+        "outfitName":"Mini Santa Baby",
+        "variations":[
+            {"id":20566, "colors":["brown"]},
+            {"id":20567, "colors":["white"]},
+            {"id":20568, "colors":["black"]},
+            {"id":20569, "colors":["blue"]},
+            {"id":20570, "colors":["blue"]},
+            {"id":20571, "colors":["purple"]},
+            {"id":20572, "colors":["red"]},
+            {"id":20573, "colors":["yellow"]},
+            {"id":20574, "colors":["orange"]},
+            {"id":20575, "colors":["pink"]},
+            {"id":20576, "colors":["brown"]},
+            {"id":20577, "colors":["white"]},
+            {"id":20578, "colors":["black"]},
+            {"id":20579, "colors":["blue"]},
+            {"id":20580, "colors":["blue"]},
+            {"id":20581, "colors":["purple"]},
+            {"id":20582, "colors":["red"]},
+            {"id":20583, "colors":["yellow"]},
+            {"id":20584, "colors":["orange"]},
+            {"id":20585, "colors":["pink"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nMini Santa Baby (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20586, "zone":"head", "category":"hat", "security":"d9bf415f5aedf835", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Gorro",
+        "outfitName":"Mini Santa Baby",
+        "variations":[
+            {"id":20586, "colors":["red"]},
+            {"id":20587, "colors":["green"]},
+            {"id":20588, "colors":["blue"]},
+            {"id":20589, "colors":["purple"]},
+            {"id":20590, "colors":["pink"]},
+            {"id":20591, "colors":["green","blue"]},
+            {"id":20592, "colors":["brown"]},
+            {"id":20593, "colors":["yellow"]},
+            {"id":20594, "colors":["black"]},
+            {"id":20595, "colors":["white"]}
+        ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nMini Santa Baby (Navidad 2026)"},
+        "releaseDate":"2026-12-22"
     }
 ]

@@ -144,6 +144,34 @@
                     {"id":51, "colors":["white"]}
                 ], "criteria":null,
                 "releaseDate":"2026-11-04"
+            },
+            {
+                "groupId":52, "zone":"head", "category":"eyebrows", "security":"cfaec94bab03ec92",
+                "name":"Cejas",
+                "outfitName":"Polar Borealis",
+                "variations":[
+                    {"id":52, "colors":["green"]},
+                    {"id":53, "colors":["yellow"]},
+                    {"id":54, "colors":["white"]},
+                    {"id":55, "colors":["purple"]},
+                    {"id":56, "colors":["yellow"]},
+                    {"id":57, "colors":["red"]},
+                    {"id":58, "colors":["grey"]},
+                    {"id":59, "colors":["black"]},
+                    {"id":60, "colors":["blue"]},
+                    {"id":61, "colors":["pink"]},
+                    {"id":62, "colors":["brown"]},
+                    {"id":63, "colors":["white"]},
+                    {"id":64, "colors":["black"]},
+                    {"id":65, "colors":["blue"]},
+                    {"id":66, "colors":["blue"]},
+                    {"id":67, "colors":["purple"]},
+                    {"id":68, "colors":["red"]},
+                    {"id":69, "colors":["yellow"]},
+                    {"id":70, "colors":["orange"]},
+                    {"id":71, "colors":["pink"]}
+                ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"},
+                "releaseDate":"2026-12-22"
             }
         ],
         "eyes":[
@@ -903,6 +931,24 @@
                     {"id":406, "colors":["blue"]}
                 ], "criteria":{"type":"pack", "info":"Black Friday 2026", "text":"Desbloqueado en el Pack exclusivo\nBlack Friday 2026"},
                 "releaseDate":"2026-11-27"
+            },
+            {
+                "groupId":407, "zone":"face", "category":"eyes", "security":"07ab305d968e5fd2",
+                "name":"Ojos",
+                "outfitName":"Polar Borealis",
+                "variations":[
+                    {"id":407, "colors":["blue","purple"]},
+                    {"id":408, "colors":["pink","yellow"]},
+                    {"id":409, "colors":["black","white"]},
+                    {"id":410, "colors":["purple"]},
+                    {"id":411, "colors":["red"]},
+                    {"id":412, "colors":["green","orange"]},
+                    {"id":413, "colors":["purple"]},
+                    {"id":414, "colors":["red","yellow"]},
+                    {"id":415, "colors":["blue","grey"]},
+                    {"id":416, "colors":["green","pink"]}
+                ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"},
+                "releaseDate":"2026-12-22"
             }
         ],
         "mouth":[
@@ -1400,6 +1446,24 @@
                     {"id":310, "colors":["orange"]}
                 ], "criteria":{"type":"pack", "info":"mini_mkt10 / Mini Labret", "text":"Desbloqueado en el Pack exclusivo\nLabret"},
                 "releaseDate":"2026-11-04"
+            },
+            {
+                "groupId":311, "zone":"face", "category":"mouth", "security":"3e9f7b5fca613e7b",
+                "name":"Boca",
+                "outfitName":"Polar Borealis",
+                "variations":[
+                    {"id":311, "colors":["blue","purple"]},
+                    {"id":312, "colors":["blue","pink"]},
+                    {"id":313, "colors":["black","white"]},
+                    {"id":314, "colors":["blue","white"]},
+                    {"id":315, "colors":["red"]},
+                    {"id":316, "colors":["green","orange"]},
+                    {"id":317, "colors":["pink","purple"]},
+                    {"id":318, "colors":["red","yellow"]},
+                    {"id":319, "colors":["blue","silver"]},
+                    {"id":320, "colors":["pink"]}
+                ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"},
+                "releaseDate":"2026-12-22"
             }
         ]
     },
