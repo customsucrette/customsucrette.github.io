@@ -35037,5 +35037,23 @@
             {"id":20595, "colors":["white"]}
         ],"criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nMini Santa Baby (Navidad 2026)"},
         "releaseDate":"2026-12-22"
+    },
+    {
+        "groupId":20596, "zone":"head", "category":"hat", "security":"37a9be27f1fde0cc", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Diadema",
+        "outfitName":"Christmas Party",
+        "variations":[
+            {"id":20596, "colors":["brown","golden"]},
+            {"id":20597, "colors":["brown","silver"]},
+            {"id":20598, "colors":["brown","golden"]},
+            {"id":20599, "colors":["brown","silver"]},
+            {"id":20600, "colors":["golden","white"]},
+            {"id":20601, "colors":["silver","white"]},
+            {"id":20602, "colors":["black","golden"]},
+            {"id":20603, "colors":["black","silver"]},
+            {"id":20604, "colors":["golden","grey"]},
+            {"id":20605, "colors":["grey","silver"]}
+        ], "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado durante el evento\nNavidad 2026"},
+        "releaseDate":"2026-12-25"
     }
 ]

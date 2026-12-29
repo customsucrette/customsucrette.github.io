@@ -188,10 +188,17 @@
     {"id":439, "crushName":"Thomas", "security":"5b6ea43dd70e7562", "info":"Thomas_shirtless_HW26"},
 
     {"id":448, "crushName":"Devon", "security":"f98c25414a9d2707", "info":"Devon_Christmas26"},
-
+    {"id":449, "crushName":"Devon", "security":"7f8d79b9de44d7b8", "info":"Devon_Christmas26_Coat"},
     {"id":456, "crushName":"Roy", "security":"634a4be15a495eaa", "info":"Roy_Christmas26"},
-    {"id":457, "crushName":"Jason", "security":"5206399e64e221b9", "info":"Jason_Christmas26"},
+    {"id":457, "crushName":"Jason", "security":"5206399e64e221b9", "info":"Jason_Christmas26Coat"},
     {"id":458, "crushName":"Thomas", "security":"5a90c0329c10bf64", "info":"Thomas_Christmas26"},
 
-    {"id":460, "crushName":"Amanda", "security":"9cf6f7fb1668710c", "info":"Amanda_Christmas26"}
+    {"id":460, "crushName":"Amanda", "security":"9cf6f7fb1668710c", "info":"Amanda_Christmas26PurpleCoat"},
+
+    {"id":467, "crushName":"Amanda", "security":"8234ee9da5c36961", "info":"Amanda_Christmas26Purple"},
+    {"id":468, "crushName":"Amanda", "security":"dfae7a6393af5cff", "info":"Amanda_Christmas26UglyCoat"},
+    {"id":469, "crushName":"Amanda", "security":"2da4ab2623381211", "info":"Amanda_Christmas26Ugly"},
+
+    {"id":473, "crushName":"Jason", "security":"0f713b6fee54b632", "info":"Jason_Christmas26"},
+    {"id":474, "crushName":"Jason", "security":"560d1606ada611d8", "info":"Jason_Christmas26Paper"}
 ]

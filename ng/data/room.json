@@ -4384,5 +4384,45 @@
         "name":"Serpiente de hielo",
         "roomName":"Aurora Ice Palace",
         "criteria":{"type":"gameEvent", "info":"christmas-2026", "text":"Desbloqueado en el Pack exclusivo\nPolar Borealis (Navidad 2026)"}
+    },
+    {
+        "id":669, "roomId":133, "slot":"background", "releaseDate":"2026-12-27", "light":true, "security":"635187fb22bbd1ca",
+        "name":"Paredes",
+        "roomName":"Singing in the New Year",
+        "criteria":{"type":"calendar", "info":"2026-34", "text":"Desbloqueado en el calendario\nN°34 - 2026"},
+        "backgroundColors":{
+            "day":{"color1":"FEEED4","color2":"D7ACB9","colorLight":"AC7A04"},
+            "night":{"color1":"FFA7EC","color2":"996688","colorLight":"6A10DF"}
+        }
+    },
+    {
+        "id":670, "roomId":133, "slot":"slot1", "releaseDate":"2026-12-27", "light":true, "security":"33eda14fc7786bfd",
+        "name":"Bar",
+        "roomName":"Singing in the New Year",
+        "criteria":{"type":"calendar", "info":"2026-34", "text":"Desbloqueado en el calendario\nN°34 - 2026"}
+    },
+    {
+        "id":671, "roomId":133, "slot":"slot2", "releaseDate":"2026-12-27", "light":false, "security":"00969dc28926e4ca",
+        "name":"Sofá",
+        "roomName":"Singing in the New Year",
+        "criteria":{"type":"calendar", "info":"2026-34", "text":"Desbloqueado en el calendario\nN°34 - 2026"}
+    },
+    {
+        "id":672, "roomId":133, "slot":"slot3", "releaseDate":"2026-12-27", "light":true, "security":"64cd76b6089d0f82",
+        "name":"Karaoke",
+        "roomName":"Singing in the New Year",
+        "criteria":{"type":"calendar", "info":"2026-34", "text":"Desbloqueado en el calendario\nN°34 - 2026"}
+    },
+    {
+        "id":673, "roomId":133, "slot":"slot4", "releaseDate":"2026-12-27", "light":true, "security":"cb03d899216ad008",
+        "name":"Pirámides de copas",
+        "roomName":"Singing in the New Year",
+        "criteria":{"type":"calendar", "info":"2026-34", "text":"Desbloqueado en el calendario\nN°34 - 2026"}
+    },
+    {
+        "id":674, "roomId":133, "slot":"slot5", "releaseDate":"2026-12-27", "light":true, "security":"36a9f53769cee850",
+        "name":"Globos",
+        "roomName":"Singing in the New Year",
+        "criteria":{"type":"calendar", "info":"2026-34", "text":"Desbloqueado en el calendario\nN°34 - 2026"}
     }
 ]
