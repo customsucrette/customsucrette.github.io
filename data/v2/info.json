@@ -1662,5 +1662,14 @@
 	{"groupId":36629, "category":"purse", "name":"Bolso Little Coquette"},
 	{"groupId":36639, "category":"wig", "name":"Peluca Little Coquette"},
 	{"groupId":36652, "category":"necklace", "name":"Fular Little Coquette"},
-	{"groupId":36662, "category":"necklace", "name":"Lazo Little Coquette"}
+	{"groupId":36662, "category":"necklace", "name":"Lazo Little Coquette"},
+    {"groupId":36672, "category":"accessory", "name":"Tatuajes Cyber Anubis"},
+    {"groupId":36682, "category":"accessory", "name":"Aura Cyber Anubis"},
+    {"groupId":36692, "category":"accessory", "name":"Arma Cyber Anubis"},
+    {"groupId":36702, "category":"accessory", "name":"Mangas Cyber Anubis"},
+    {"groupId":36712, "category":"Dress", "name":"Vestido Cyber Anubis"},
+    {"groupId":36722, "category":"accessory", "name":"Cinturón Cyber Anubis"},
+    {"groupId":36732, "category":"necklace", "name":"Collar Cyber Anubis"},
+    {"groupId":36742, "category":"wig", "name":"Peluca Cyber Anubis"},
+    {"groupId":36768, "category":"accessory", "name":"Máscara Cyber Anubis"}
 ]
